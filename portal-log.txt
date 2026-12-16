@@ -38,3 +38,15 @@ we have customers who are zero rated vat, 5% vat, use reverse charge VAT so if w
 
 Please can we have the installation calculation cost per man day, survey cost petrol cost etc, as free input as it takes too long to use the up/down arrows to change the costs - eg we  have set costs for different area's, different survey costs, petrol costs etc
 [1 screenshot: see the Log page]
+
+------------------------------------------------------------------------
+#8  IMPROVEMENT  |  16 Dec 2026, 11:47  |  bev@renka.co.uk
+
+We’re nearly there, everything is working perfectly that has been updated.
+
+The reverse charge  shown below is great.
+
+The supply only delivery of £295.00 + vat – needs to be again one that we can add in per project depending on distance or this would be a figure that would be included in the installation cost.
+
+Can we have this so we can either include or not include in the quotation please?
+[2 screenshots: see the Log page]
